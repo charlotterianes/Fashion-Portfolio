@@ -1,4 +1,4 @@
-# 👗 Wardrobe Portfolio Tracker
+# Wardrobe Portfolio Tracker
 
 Treat your closet like an investment portfolio. Each item is an asset, each outfit photo is a trade log.
 
